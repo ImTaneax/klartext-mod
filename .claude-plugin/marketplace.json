@@ -1,0 +1,14 @@
+{
+  "name": "klartext-mod",
+  "description": "One bar above the prompt: context, 5-hour and 7-day usage, prompt cache, and a Master prompt button that turns an angry, dictated or messy draft into a clear prompt in the same language. Original brings your draft back.",
+  "owner": {
+    "name": "ImTaneax"
+  },
+  "plugins": [
+    {
+      "name": "klartext-mod",
+      "source": "./",
+      "description": "One bar above the prompt: context, 5-hour and 7-day usage, prompt cache, and a Master prompt button that turns an angry, dictated or messy draft into a clear prompt in the same language. Original brings your draft back."
+    }
+  ]
+}

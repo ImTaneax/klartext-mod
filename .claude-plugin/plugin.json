@@ -1,0 +1,19 @@
+{
+  "name": "klartext-mod",
+  "version": "0.1.0",
+  "description": "One bar above the prompt: context, 5-hour and 7-day usage, prompt cache, and a Master prompt button that turns an angry, dictated or messy draft into a clear prompt in the same language. Original brings your draft back.",
+  "author": {
+    "name": "ImTaneax"
+  },
+  "homepage": "https://github.com/ImTaneax/klartext-mod",
+  "repository": "https://github.com/ImTaneax/klartext-mod",
+  "license": "MIT",
+  "keywords": [
+    "prompt",
+    "mod",
+    "usage",
+    "cache",
+    "german"
+  ],
+  "types": "./types/index.d.ts"
+}
